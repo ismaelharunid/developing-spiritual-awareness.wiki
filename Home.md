@@ -1,0 +1,1 @@
+Welcome to the developing-spiritual-awareness wiki!
